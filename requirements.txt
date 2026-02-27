@@ -1,0 +1,83 @@
+# Digital Twin Prescriptive Maintenance System v3.0 (Industry 5.0)
+# Install with: pip install -r requirements.txt
+
+# =============================================================================
+# CORE DEPENDENCIES
+# =============================================================================
+
+# Core scientific computing
+numpy>=1.21.0
+scipy>=1.7.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+scikit-learn>=1.0.0
+
+# Deep Learning (TensorFlow)
+tensorflow>=2.8.0
+
+# 3D Visualization
+pyvista>=0.36.0
+vtk>=9.1.0
+
+# CAD Geometry (pythonOCC)
+pythonocc-core>=7.6.0
+
+# =============================================================================
+# ADVANCED TRAINING DEPENDENCIES
+# =============================================================================
+
+# OpenFOAM interface (optional)
+pyfoam>=2021.6
+
+# Dataset download and processing
+requests>=2.27.0
+h5py>=3.6.0
+
+# Federated Learning
+flwr>=1.0.0
+
+# Hyperparameter optimization
+optuna>=3.0.0
+
+# =============================================================================
+# INDUSTRY 5.0 DEPENDENCIES
+# =============================================================================
+
+# Web Dashboard (Dash)
+dash>=2.0.0
+plotly>=5.0.0
+flask>=2.0.0
+
+# Explainable AI (XAI)
+shap>=0.40.0
+
+# IoT / Real-time Streaming
+paho-mqtt>=1.6.0
+opcua-asyncio>=0.9.0
+
+# Reinforcement Learning
+gym>=0.23.0
+
+# Cost-Benefit Analysis
+openpyxl>=3.0.0
+
+# Industrial Interoperability
+python-opcua>=1.5.0
+
+# =============================================================================
+# UTILITY DEPENDENCIES
+# =============================================================================
+
+# Additional utilities
+tqdm>=4.62.0
+joblib>=1.1.0
+pydantic>=2.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+
+# Note: OpenFOAM must be installed separately
+# Download from: https://openfoam.org/download/
+# Recommended version: OpenFOAM v2112 or later
+
+# For GPU acceleration: pip install tensorflow-gpu>=2.8.0
+# For advanced RL: pip install stable-baselines3>=1.6.0
